@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jourabi <jourabi@student.42.fr>            +#+  +:+       +#+        */
+/*   By: zaza <zaza@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:50:20 by jourabi           #+#    #+#             */
-/*   Updated: 2026/12/08 15:39:29 by jourabi          ###   ########.fr       */
+/*   Updated: 2026/12/09 20:59:51 by zaza             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 
 # include <unistd.h>
 # include <stdlib.h>
-# include "libft.h"
+# include "libft/libft.h"
 
 
 
