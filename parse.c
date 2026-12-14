@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   parse.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: zaza <zaza@student.42.fr>                  +#+  +:+       +#+        */
+/*   By: jourabi <jourabi@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 15:30:24 by jourabi           #+#    #+#             */
-/*   Updated: 2026/12/11 21:36:22 by zaza             ###   ########.fr       */
+/*   Updated: 2026/12/14 13:55:06 by jourabi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -105,7 +105,7 @@ int	parse_numbers(int argc, char **argv, int start, int **out)
 	i = 0;
 	while (i < n)
 	{
-		if (!parse_one(argv[start + i], *out + 1))
+		if (!parse_one(argv[start + i], *out + i))
 		{
 			free(*out);
 			return (-1);
