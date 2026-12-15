@@ -6,7 +6,7 @@
 /*   By: jourabi <jourabi@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:50:20 by jourabi           #+#    #+#             */
-/*   Updated: 2026/12/14 16:45:19 by jourabi          ###   ########.fr       */
+/*   Updated: 2026/12/15 17:37:27 by jourabi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,5 +43,14 @@ void	stack_free(t_stack *s);
 
 //index.c
 void	assign_index(t_stack *s);
+
+//disorder.c
+double	disorder(t_stack *s);
+
+//core.c
+void	core_swap(t_stack *s);
+void	core_rotate(t_stack *s);
+void	core_rrotate(t_stack *s);
+void	core_push(t_stack *dest, t_stack *src);
 
 #endif

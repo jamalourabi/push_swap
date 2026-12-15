@@ -3,7 +3,7 @@ CC = cc
 FLAGS = -Wall -Wextra -Werror
 LIBFT = libft/libft.a
 
-SRCS = main.c parse.c stack.c push.c rotate.c rrotate.c swap.c index.c
+SRCS = main.c parse.c stack.c core.c push.c rotate.c rrotate.c swap.c index.c disorder.c
 OBJS = $(SRCS:.c=.o)
 
 all : $(NAME)
