@@ -6,7 +6,7 @@
 /*   By: jourabi <jourabi@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:50:20 by jourabi           #+#    #+#             */
-/*   Updated: 2026/12/15 17:37:27 by jourabi          ###   ########.fr       */
+/*   Updated: 2026/12/16 22:12:01 by jourabi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,5 +52,33 @@ void	core_swap(t_stack *s);
 void	core_rotate(t_stack *s);
 void	core_rrotate(t_stack *s);
 void	core_push(t_stack *dest, t_stack *src);
+
+//swap.c
+void	sa(t_stack *a);
+void	sb(t_stack *b);
+void	ss(t_stack *a, t_stack *b);
+
+//push.c
+void	pa(t_stack *a, t_stack *b);
+void	pb(t_stack *a, t_stack *b);
+
+//rotate.c
+void	ra(t_stack *a);
+void	rb(t_stack *b);
+void	rr(t_stack *a, t_stack *b);
+
+//rrotate.c
+void	rra(t_stack *a);
+void	rrb(t_stack *b);
+void	rrr(t_stack *a, t_stack *b);
+
+//sort_simple.c
+void	sort_simple(t_stack *a, t_stack *b);
+
+//is_sorted.c
+int		is_sorted(t_stack *a);
+
+//sort.small.c
+void	sort_small(t_stack *a, t_stack *b);
 
 #endif
