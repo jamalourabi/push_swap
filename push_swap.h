@@ -6,7 +6,7 @@
 /*   By: jourabi <jourabi@student.42.fr>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 14:50:20 by jourabi           #+#    #+#             */
-/*   Updated: 2026/12/16 22:12:01 by jourabi          ###   ########.fr       */
+/*   Updated: 2026/12/19 06:51:02 by jourabi          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -80,5 +80,8 @@ int		is_sorted(t_stack *a);
 
 //sort.small.c
 void	sort_small(t_stack *a, t_stack *b);
+
+//sort_complex.c
+void	sort_complex(t_stack *a, t_stack *b);
 
 #endif
